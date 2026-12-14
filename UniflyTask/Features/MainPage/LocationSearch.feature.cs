@@ -110,15 +110,21 @@ namespace UniflyTask.Features.MainPage
         
         [global::NUnit.Framework.TestAttribute()]
         [global::NUnit.Framework.DescriptionAttribute("Search by Location (Paris and Port of Antwerp)")]
+        [global::NUnit.Framework.CategoryAttribute("search")]
+        [global::NUnit.Framework.CategoryAttribute("smoke")]
+        [global::NUnit.Framework.CategoryAttribute("regression")]
         public async global::System.Threading.Tasks.Task SearchByLocationParisAndPortOfAntwerp()
         {
-            string[] tagsOfScenario = ((string[])(null));
+            string[] tagsOfScenario = new string[] {
+                    "search",
+                    "smoke",
+                    "regression"};
             global::System.Collections.Specialized.OrderedDictionary argumentsOfScenario = new global::System.Collections.Specialized.OrderedDictionary();
             string pickleIndex = "0";
             global::Reqnroll.ScenarioInfo scenarioInfo = new global::Reqnroll.ScenarioInfo("Search by Location (Paris and Port of Antwerp)", null, tagsOfScenario, argumentsOfScenario, featureTags, pickleIndex);
             string[] tagsOfRule = ((string[])(null));
             global::Reqnroll.RuleInfo ruleInfo = null;
-#line 3
+#line 4
 this.ScenarioInitialize(scenarioInfo, ruleInfo);
 #line hidden
             if ((global::Reqnroll.TagHelper.ContainsIgnoreTag(scenarioInfo.CombinedTags) || global::Reqnroll.TagHelper.ContainsIgnoreTag(featureTags)))
@@ -128,36 +134,36 @@ this.ScenarioInitialize(scenarioInfo, ruleInfo);
             else
             {
                 await this.ScenarioStartAsync();
-#line 4
+#line 5
  await testRunner.GivenAsync("I open the Unifly map application", ((string)(null)), ((global::Reqnroll.Table)(null)), "Given ");
 #line hidden
-#line 5
+#line 6
  await testRunner.WhenAsync("I search for \"Paris\" in the location search field", ((string)(null)), ((global::Reqnroll.Table)(null)), "When ");
 #line hidden
-#line 6
+#line 7
  await testRunner.AndAsync("I select the search suggestion containing \"PARIS - 0000034 (U_SPACE)\"", ((string)(null)), ((global::Reqnroll.Table)(null)), "And ");
 #line hidden
-#line 7
+#line 8
  await testRunner.ThenAsync("the selected location \"PARIS - 0000034 (U_SPACE)\" should be displayed in the UI", ((string)(null)), ((global::Reqnroll.Table)(null)), "Then ");
 #line hidden
-#line 8
+#line 9
  await testRunner.AndAsync("the map should center on exact API coordinates \"48.8404, 2.4596\" and UI coordinat" +
                         "es \"48° 50′ 25″ N 2° 27′ 35″ E\"", ((string)(null)), ((global::Reqnroll.Table)(null)), "And ");
 #line hidden
-#line 9
+#line 10
  await testRunner.WhenAsync("I clear the selected location", ((string)(null)), ((global::Reqnroll.Table)(null)), "When ");
 #line hidden
-#line 10
+#line 11
  await testRunner.AndAsync("I search for \"Port of Antwerp\" in the location search field", ((string)(null)), ((global::Reqnroll.Table)(null)), "And ");
 #line hidden
-#line 11
+#line 12
  await testRunner.AndAsync("I select the search suggestion containing \"PORT OF ANTWERP - 0000035 (U_SPACE)\"", ((string)(null)), ((global::Reqnroll.Table)(null)), "And ");
 #line hidden
-#line 12
+#line 13
  await testRunner.ThenAsync("the selected location \"PORT OF ANTWERP - 0000035 (U_SPACE)\" should be displayed i" +
                         "n the UI", ((string)(null)), ((global::Reqnroll.Table)(null)), "Then ");
 #line hidden
-#line 13
+#line 14
  await testRunner.AndAsync("the map should center on exact API coordinates \"51.3019, 4.3043\" and UI coordinat" +
                         "es \"51° 18′ 07″ N 4° 18′ 15″ E\"", ((string)(null)), ((global::Reqnroll.Table)(null)), "And ");
 #line hidden

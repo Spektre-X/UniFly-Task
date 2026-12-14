@@ -111,16 +111,20 @@ namespace UniflyTask.Features.MainPage
         [global::NUnit.Framework.TestAttribute()]
         [global::NUnit.Framework.DescriptionAttribute("Switch through all available languages and verify server response, UI placeholder" +
             ", and persistence")]
+        [global::NUnit.Framework.CategoryAttribute("smoke")]
+        [global::NUnit.Framework.CategoryAttribute("language")]
         public async global::System.Threading.Tasks.Task SwitchThroughAllAvailableLanguagesAndVerifyServerResponseUIPlaceholderAndPersistence()
         {
-            string[] tagsOfScenario = ((string[])(null));
+            string[] tagsOfScenario = new string[] {
+                    "smoke",
+                    "language"};
             global::System.Collections.Specialized.OrderedDictionary argumentsOfScenario = new global::System.Collections.Specialized.OrderedDictionary();
             string pickleIndex = "0";
             global::Reqnroll.ScenarioInfo scenarioInfo = new global::Reqnroll.ScenarioInfo("Switch through all available languages and verify server response, UI placeholder" +
                     ", and persistence", null, tagsOfScenario, argumentsOfScenario, featureTags, pickleIndex);
             string[] tagsOfRule = ((string[])(null));
             global::Reqnroll.RuleInfo ruleInfo = null;
-#line 3
+#line 4
 this.ScenarioInitialize(scenarioInfo, ruleInfo);
 #line hidden
             if ((global::Reqnroll.TagHelper.ContainsIgnoreTag(scenarioInfo.CombinedTags) || global::Reqnroll.TagHelper.ContainsIgnoreTag(featureTags)))
@@ -130,7 +134,7 @@ this.ScenarioInitialize(scenarioInfo, ruleInfo);
             else
             {
                 await this.ScenarioStartAsync();
-#line 4
+#line 5
  await testRunner.GivenAsync("I open the Unifly map application", ((string)(null)), ((global::Reqnroll.Table)(null)), "Given ");
 #line hidden
                 global::Reqnroll.Table table1 = new global::Reqnroll.Table(new string[] {
@@ -157,11 +161,11 @@ this.ScenarioInitialize(scenarioInfo, ruleInfo);
                             "Fran�ais",
                             "fr",
                             "Recherche de lieux..."});
-#line 5
+#line 6
  await testRunner.WhenAsync("I switch through each language and verify the server response and search placehol" +
                         "der:", ((string)(null)), table1, "When ");
 #line hidden
-#line 14
+#line 15
  await testRunner.ThenAsync("the selected language \"fr\" with placeholder \"Recherche de lieux...\" should persis" +
                         "t after reloading the page", ((string)(null)), ((global::Reqnroll.Table)(null)), "Then ");
 #line hidden

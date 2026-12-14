@@ -1,5 +1,6 @@
 ﻿Feature: Location Search
 
+@search @smoke @regression
 Scenario: Search by Location (Paris and Port of Antwerp)
 	Given I open the Unifly map application
 	When I search for "Paris" in the location search field
