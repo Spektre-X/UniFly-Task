@@ -5,8 +5,11 @@ Automated end-to-end BDD test suite for the Unifly Demo Map web application, bui
 Project Structure
 
 • Features/MainPage/ - Gherkin feature files defining test scenarios (LanguageSelection.Feature, LocationSearch.feature).
+
 • Pages/ - Page Object Model (MainPage.cs) holding UI locators, browser actions, and network response interception.
+
 • StepDefinitions/MainPage/ - C# step bindings (LanguageSwitchSteps.cs, LocationSearchSteps.cs) with UI and API assertions.
+
 • Hooks/ - Scenario lifecycle management (Hooks.cs) handling Playwright browser setup, geolocation permissions, and tag filtering.
 
 Automated Scenarios
